@@ -4,9 +4,6 @@
 
 AI & software engineer in Florianópolis, Brazil. I build AI systems and the software around them: agents, retrieval pipelines and inference infrastructure, plus the routing, tool access, evaluation and cost work that decides whether a model actually ships. I've hired and led engineering teams, and I care about clean, considered interfaces.
 
-- 🌍 Open to remote or hybrid roles in any time zone
-- ⚡ Fun fact: love to play squash
-
 <br clear="both"/>
 
 ### 🧰 Skills & Frameworks
