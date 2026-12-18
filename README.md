@@ -7,13 +7,6 @@ AI & software engineer in Florianópolis, Brazil. I build AI systems and the sof
 - 🌍 Open to remote or hybrid roles in any time zone
 - ⚡ Fun fact: love to play squash
 
-<p>
-  <a href="https://www.linkedin.com/in/carlos-r-morales-b3484b159/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=fff" alt="LinkedIn"/></a>
-  <a href="https://medium.com/@crmorales5dh"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=fff" alt="Medium"/></a>
-  <a href="https://orcid.org/0000-0003-0699-5160"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=fff" alt="ORCID"/></a>
-  <a href="mailto:crmorales5dh@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=fff" alt="Email"/></a>
-</p>
-
 <br clear="both"/>
 
 ### 🧰 Skills & Frameworks
